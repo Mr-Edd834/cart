@@ -1,0 +1,14 @@
+h1 {
+  font-family: "roboto mono", monospace;
+}
+.header {
+    text-align: center;
+    background-color: #f5eff7;
+    padding: 20px;
+    border-bottom: 2px solid #dee2e6;
+}
+body {
+    font-family: "Noto Serif", serif;
+    background-color: #e74646;
+    color: #d13e11;
+}
